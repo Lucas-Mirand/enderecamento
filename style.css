@@ -1,0 +1,27 @@
+/* ============================================
+   LOGTECH WMS — Estilos Customizados
+   Nota: a maior parte do estilo é feita via
+   classes utilitárias do Tailwind CSS.
+   Use este arquivo para sobrescrever ou
+   adicionar estilos que não são cobertos
+   pelo Tailwind.
+   ============================================ */
+
+/* Garante fonte sans-serif padrão em todo o app */
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Scroll suave global */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Remove o outline padrão do browser em botões e selects,
+   substituído pelo ring do Tailwind */
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: none;
+}
